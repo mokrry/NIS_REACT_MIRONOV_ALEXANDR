@@ -1,0 +1,77 @@
+{
+  "appName": "E-commerce Admin",
+  "nav": {
+    "dashboard": "Dashboard",
+    "products": "Products",
+    "profile": "Profile",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "login": {
+    "title": "Login",
+    "username": "Username",
+    "password": "Password",
+    "submit": "Sign in",
+    "register": "Register",
+    "hint": "You can use DummyJSON test user: emilys / emilyspass"
+  },
+  "register": {
+    "title": "Register",
+    "stub": "DummyJSON doesn't support real registration. This is a UI stub."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "text": "Welcome to the admin panel."
+  },
+  "products": {
+    "title": "Products",
+    "search": "Search by title...",
+    "empty": "No results",
+    "loading": "Loading products...",
+    "error": "Failed to load products",
+    "table": {
+      "title": "Title",
+      "category": "Category",
+      "price": "Price",
+      "rating": "Rating"
+    },
+    "pagination": {
+      "prev": "Prev",
+      "next": "Next",
+      "page": "Page"
+    }
+  },
+  "product": {
+    "title": "Product",
+    "back": "Back to list",
+    "loading": "Loading product...",
+    "error": "Failed to load product"
+  },
+  "profile": {
+    "title": "Profile",
+    "name": "Name",
+    "email": "Email",
+    "logout": "Logout"
+  },
+  "settings": {
+    "title": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "pageSize": "Catalog page size",
+    "themes": { "light": "Light", "dark": "Dark" }
+  },
+  "errors": {
+    "required": "This field is required",
+    "min": "Too short",
+    "unauthorized": "Wrong username or password",
+    "unknown": "Unknown error"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "goHome": "Go home"
+  },
+  "logout": {
+    "title": "Logging out...",
+    "done": "Session cleared"
+  }
+}
